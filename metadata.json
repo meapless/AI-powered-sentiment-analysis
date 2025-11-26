@@ -1,0 +1,5 @@
+{
+  "name": "TrustCart",
+  "description": "AI-powered e-commerce sentiment analysis tool that generates trust scores and summaries from product reviews using Gemini.",
+  "requestFramePermissions": []
+}
